@@ -230,3 +230,47 @@ section.hero {
     transform: translateY(-15rem);
   }
 }
+
+@media (width < 80em) {
+  section.hero {
+    max-width: 22.5rem;
+    padding: 1rem 1.5rem 3rem;
+
+    display: flex;
+    flex-direction: column-reverse;
+
+    gap: 2rem;
+
+    & > div:nth-child(2) {
+      display: block;
+      width: 100%;
+      max-width: 19.5rem;
+      height: 19.5rem;
+    }
+
+    & h1 {
+      font:
+        800 2rem/1.25 "Syne",
+        sans-serif;
+
+      max-width: 19.5rem;
+    }
+
+    & h1 div {
+      height: 2.5rem;
+    }
+  }
+
+  & .buttons {
+    display: flex;
+    flex-direction: column-reverse;
+
+    gap: 1.5rem;
+  }
+
+  & .button {
+    &.buy {
+      padding: 1.5rem 2rem;
+    }
+  }
+}

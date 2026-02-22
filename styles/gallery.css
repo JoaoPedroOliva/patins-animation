@@ -109,3 +109,41 @@ section.gallery {
     transform: translateY(100%);
   }
 }
+
+@media (width < 80em) {
+  section.gallery {
+    max-width: 22.5rem;
+    padding: 1.5rem;
+
+    & header {
+      display: grid;
+      gap: 0.5rem;
+
+      & span {
+        font: 500 0.75rem/1.5 var(--ff-base);
+      }
+
+      & h2 {
+        font:
+          800 1.5rem/1.2 "Syne",
+          sans-serif;
+      }
+    }
+
+    .content {
+      max-width: 22.5rem;
+      display: grid;
+      grid-template-areas:
+        "A"
+        "B"
+        "C"
+        "D";
+
+      gap: 1;
+
+      & figure img {
+        height: 16.125rem;
+      }
+    }
+  }
+}
